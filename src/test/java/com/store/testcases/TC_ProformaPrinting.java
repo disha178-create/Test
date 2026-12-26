@@ -193,12 +193,12 @@ public class TC_ProformaPrinting extends BaseClass {
 //        );
 
         soft.assertEquals(
-                actualRemarks,
+        		actualRemarks,
                 "Remarks field", 
                 "FAIL: Remarks are incorrect" 
         );
-
-
+        
+       
         // 7. Final Assertion
         soft.assertAll();  
        

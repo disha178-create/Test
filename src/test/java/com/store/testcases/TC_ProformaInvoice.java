@@ -172,7 +172,7 @@ public class TC_ProformaInvoice extends BaseClass {
 //                actualItem.toUpperCase().contains("20MM"),
 //                "FAIL: Item Name is incorrect"
 //        );
-
+ 
         soft.assertEquals( 
                 actualQty,
                 "20",
