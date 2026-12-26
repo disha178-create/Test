@@ -1,0 +1,45 @@
+13:23:24.945 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+13:23:31.567 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SHK/RE01/2627/0034
+13:23:31.567 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+13:23:31.956 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+13:23:31.957 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+13:25:30.149 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+13:25:57.364 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+13:26:01.915 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+13:26:54.924 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+13:26:59.208 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+13:28:11.730 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+13:28:16.260 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+14:26:06.890 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:26:12.435 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+14:26:17.476 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SHK/RE01/2627/0035
+14:26:17.476 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+14:26:17.844 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+14:26:17.844 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+14:30:12.282 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+14:30:54.535 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+14:31:40.683 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+14:33:38.306 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:33:44.514 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+14:33:51.764 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SHK/RE01/2627/0036
+14:33:51.764 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+14:33:52.140 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+14:33:52.140 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+14:39:11.754 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:39:16.756 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+14:39:22.870 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SHK/RE01/2627/0037
+14:39:22.870 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+14:39:23.253 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+14:39:23.253 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+17:19:18.852 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+17:19:24.293 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+17:35:47.160 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+17:35:52.317 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+17:35:58.961 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SHK/RE01/2627/0030
+17:35:58.963 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+17:35:59.311 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+17:35:59.311 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+17:53:12.585 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+17:53:20.265 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+17:53:21.225 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+17:53:21.372 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************

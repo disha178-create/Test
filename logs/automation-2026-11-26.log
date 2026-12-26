@@ -1,0 +1,46 @@
+19:14:42.613 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+19:14:43.845 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+19:16:24.470 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+19:16:28.872 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+19:16:29.735 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+19:17:24.239 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+19:17:28.551 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+19:17:29.253 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+19:17:53.571 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+19:17:57.763 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+19:17:58.536 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+19:18:45.686 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+19:18:50.112 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+19:18:50.828 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+19:18:52.513 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+19:18:54.634 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+19:18:54.634 [main] INFO  com.store.testcases.TC_RequisitionPage - All record saves successfully
+19:19:09.576 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:20:00.252 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+10:17:59.173 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+10:36:44.223 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+10:39:49.661 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+10:41:17.477 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+10:43:16.014 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+11:03:06.461 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+11:03:11.080 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+11:03:12.694 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+11:04:18.772 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+11:04:22.598 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+11:04:23.210 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+11:05:57.537 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+11:06:01.591 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+11:06:02.467 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+11:06:43.890 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+11:06:48.172 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+11:06:49.466 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+11:06:52.410 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+11:06:54.525 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+11:06:54.525 [main] INFO  com.store.testcases.TC_RequisitionPage - All record saves successfully
+11:14:25.698 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+11:15:51.211 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+11:16:01.020 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+11:16:04.112 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+11:16:08.183 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+11:16:10.308 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+11:16:10.309 [main] INFO  com.store.testcases.TC_RequisitionPage - All record saves successfully

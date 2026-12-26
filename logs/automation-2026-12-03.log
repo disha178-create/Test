@@ -1,0 +1,54 @@
+19:11:43.671 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Number: 
+19:11:43.686 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Date: 
+19:11:43.686 [main] INFO  com.store.testcases.TC_ProformaPrinting - Item: null
+19:11:43.686 [main] INFO  com.store.testcases.TC_ProformaPrinting - Quantity: 20.000
+19:11:43.686 [main] INFO  com.store.testcases.TC_ProformaPrinting - List Rate: 150.00
+19:11:43.686 [main] INFO  com.store.testcases.TC_ProformaPrinting - Business Term: null
+19:11:43.686 [main] INFO  com.store.testcases.TC_ProformaPrinting - Remarks: Remarks field
+15:18:58.359 [main] INFO  com.store.testcases.TC_ProformaPrinting - **************Demo RMC opened succssesfully**************
+15:19:10.393 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Invoice Save button clicked
+15:19:11.172 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Number: DP/PI/2627/0018
+15:19:11.172 [main] INFO  com.store.testcases.TC_ProformaPrinting - Date: 01-Dec-2026
+15:19:11.173 [main] INFO  com.store.testcases.TC_ProformaPrinting - Tax Type: 1
+15:19:11.173 [main] INFO  com.store.testcases.TC_ProformaPrinting - Party: null
+15:19:11.173 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Number: 
+15:19:11.173 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Date: 
+15:19:11.174 [main] INFO  com.store.testcases.TC_ProformaPrinting - Item: null
+15:19:11.174 [main] INFO  com.store.testcases.TC_ProformaPrinting - Quantity: 20.000
+15:19:11.174 [main] INFO  com.store.testcases.TC_ProformaPrinting - List Rate: 150.00
+15:19:11.174 [main] INFO  com.store.testcases.TC_ProformaPrinting - Business Term: null
+15:19:11.174 [main] INFO  com.store.testcases.TC_ProformaPrinting - Remarks: Remarks field
+13:10:14.231 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+13:10:20.033 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+13:15:38.305 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+13:15:43.740 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+13:16:14.523 [main] INFO  com.store.testcases.TC_ProformaPrinting - **************Demo RMC opened succssesfully**************
+13:16:26.843 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Invoice Save button clicked
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Number: DP/PI/2627/0019
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Date: 01-Dec-2026
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Tax Type: 1
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Party: null
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Number: 
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Date: 
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Item: null
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Quantity: 20.000
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - List Rate: 150.00
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Business Term: null
+13:16:27.618 [main] INFO  com.store.testcases.TC_ProformaPrinting - Remarks: Remarks field
+14:50:18.774 [main] INFO  com.store.testcases.TC_ProformaPrinting - **************Demo RMC opened succssesfully**************
+14:50:32.854 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Invoice Save button clicked
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Number: DP/PI/2627/0018
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Date: 01-Dec-2026
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Tax Type: 1
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Party: null
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Number: 
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - PO Date: 
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Item: null
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Quantity: 20.000
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - List Rate: 150.00
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Business Term: null
+14:50:33.613 [main] INFO  com.store.testcases.TC_ProformaPrinting - Remarks: Remarks field
+12:28:52.291 [main] INFO  com.store.testcases.TC_ProformaPrinting - **************Demo RMC opened succssesfully**************
+12:29:06.455 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Invoice Save button clicked
+12:29:07.807 [main] INFO  com.store.testcases.TC_ProformaPrinting - Proforma Number: DP/PI/2627/0018
+12:29:07.807 [main] INFO  com.store.testcases.TC_ProformaPrinting - Date: 01-Dec-2026

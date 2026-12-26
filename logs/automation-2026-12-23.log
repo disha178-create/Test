@@ -1,0 +1,55 @@
+10:41:10.983 [main] INFO  com.store.testcases.TC_InquiryPage - Expiry Date17-Dec-2026
+10:41:10.989 [main] INFO  com.store.testcases.TC_InquiryPage - Item Name=null
+10:41:10.989 [main] INFO  com.store.testcases.TC_InquiryPage - HSN Code38245010
+10:41:10.989 [main] INFO  com.store.testcases.TC_InquiryPage - Quantity=10.450
+10:41:10.989 [main] INFO  com.store.testcases.TC_InquiryPage - Vendor Name=null
+10:41:10.989 [main] INFO  com.store.testcases.TC_InquiryPage - Submit by=By Phone
+10:41:10.989 [main] INFO  com.store.testcases.TC_InquiryPage - Remarks fiedlRemarks field
+11:09:39.060 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+11:10:09.734 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+11:47:29.048 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+12:21:10.309 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+12:21:31.623 [main] INFO  com.store.testcases.TC_PurchaseOrder - SHK/PO/2627/0352Purchase Number
+12:21:31.642 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+12:21:31.663 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+12:21:31.683 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+12:21:31.702 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+12:21:31.715 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date
+12:21:31.732 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullItem Name
+12:21:31.756 [main] INFO  com.store.testcases.TC_PurchaseOrder - 350.00List Rate
+12:21:31.778 [main] INFO  com.store.testcases.TC_PurchaseOrder - 50.678Quantity
+12:21:31.793 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullBussiness Term
+12:28:22.259 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+12:28:43.331 [main] INFO  com.store.testcases.TC_PurchaseOrder - SHK/PO/2627/0353Purchase Number
+12:28:43.362 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+12:28:43.385 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+12:28:43.408 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+12:28:43.432 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+12:28:43.453 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date
+12:28:43.478 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullItem Name
+12:28:43.497 [main] INFO  com.store.testcases.TC_PurchaseOrder - 350.00List Rate
+12:28:43.511 [main] INFO  com.store.testcases.TC_PurchaseOrder - 50.678Quantity
+12:28:43.532 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullBussiness Term
+12:34:58.721 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+13:13:30.666 [main] INFO  com.store.testcases.TC_ProformaInvoice - **************Demo RMC opened succssesfully**************
+13:14:46.563 [main] INFO  com.store.testcases.TC_ProformaInvoice - **************Demo RMC opened succssesfully**************
+13:14:59.264 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Invoice Save button clicked
+13:15:00.064 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Number: PI/0033/2627
+13:15:00.065 [main] INFO  com.store.testcases.TC_ProformaInvoice - Date: 01-Dec-2026
+13:15:00.065 [main] INFO  com.store.testcases.TC_ProformaInvoice - Tax Type: 1
+13:15:00.065 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quotation: null
+13:15:00.065 [main] INFO  com.store.testcases.TC_ProformaInvoice - Party: null
+13:15:00.066 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Number: 45678
+13:15:00.066 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Date: 10-Dec-2026
+13:15:00.067 [main] INFO  com.store.testcases.TC_ProformaInvoice - Item: null
+13:15:00.067 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quantity: 20.000
+13:15:00.068 [main] INFO  com.store.testcases.TC_ProformaInvoice - List Rate: 150.00
+13:15:00.069 [main] INFO  com.store.testcases.TC_ProformaInvoice - Business Term: null
+13:15:00.069 [main] INFO  com.store.testcases.TC_ProformaInvoice - Remarks: Remarks field
+13:20:52.056 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+13:21:12.759 [main] INFO  com.store.testcases.TC_PurchaseOrder - SHK/PO/2627/0352Purchase Number
+13:21:12.779 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+13:21:12.796 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+13:21:12.814 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+13:21:12.834 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+13:21:12.852 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date

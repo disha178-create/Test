@@ -1,0 +1,58 @@
+13:13:27.282 [main] INFO  com.store.testcases.TC_Quotation - **************Demo RMC opened succssesfully**************
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Quotation Number=SHK/PQ/2627/00047
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Tax Type=3
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Vendor Namenull
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Reference NoQT/123/567
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Reference Date01-Jan-2027
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Payment Termnull
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Item Namenull
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Item Tax 18
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Item Quantity40.560
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - List Rate850.6000
+13:13:51.114 [main] INFO  com.store.testcases.TC_Quotation - Business Termnull
+13:28:48.725 [main] INFO  com.store.testcases.TC_Quotation - **************Demo RMC opened succssesfully**************
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Quotation Number=SHK/PQ/2627/00047
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Tax Type=3
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Vendor Namenull
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Reference NoQT/123/567
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Reference Date01-Jan-2027
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Payment Termnull
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Item Namenull
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Item Tax 18
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Item Quantity40.560
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - List Rate850.6000
+13:29:03.042 [main] INFO  com.store.testcases.TC_Quotation - Business Termnull
+14:24:06.209 [main] INFO  com.store.testcases.TC_Quotation - **************Demo RMC opened succssesfully**************
+14:24:32.036 [main] INFO  com.store.testcases.TC_Quotation - Quotation Number=SHK/PQ/2627/00047
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Tax Type=3
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Vendor Namenull
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Reference NoQT/123/567
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Reference Date01-Jan-2027
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Payment Termnull
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Item Namenull
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Item Tax 18
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Item Quantity40.560
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - List Rate850.6000
+14:24:32.037 [main] INFO  com.store.testcases.TC_Quotation - Business Termnull
+17:26:45.416 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+17:26:58.606 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry NoSHK/PE01/2627/0022
+17:26:58.606 [main] INFO  com.store.testcases.TC_InquiryPage - Expiry Date17-Dec-2026
+17:26:58.606 [main] INFO  com.store.testcases.TC_InquiryPage - Item Name=null
+17:26:58.606 [main] INFO  com.store.testcases.TC_InquiryPage - HSN Code38245010
+17:26:58.606 [main] INFO  com.store.testcases.TC_InquiryPage - Quantity=10.450
+17:26:58.611 [main] INFO  com.store.testcases.TC_InquiryPage - Vendor Name=null
+17:26:58.611 [main] INFO  com.store.testcases.TC_InquiryPage - Submit by=By Phone
+17:26:58.611 [main] INFO  com.store.testcases.TC_InquiryPage - Remarks fiedlRemarks field
+17:29:30.446 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+17:31:11.503 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+17:31:29.721 [main] INFO  com.store.testcases.TC_PurchaseOrder - SHK/PO/2627/0351Purchase Number
+17:31:29.738 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+17:31:29.755 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+17:31:29.781 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+17:31:29.801 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+17:31:29.821 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date
+17:31:29.839 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullItem Name
+17:31:29.859 [main] INFO  com.store.testcases.TC_PurchaseOrder - 350.00List Rate
+17:31:29.871 [main] INFO  com.store.testcases.TC_PurchaseOrder - 50.678Quantity
+17:31:29.897 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullBussiness Term
+17:41:38.135 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************

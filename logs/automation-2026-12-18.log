@@ -1,0 +1,46 @@
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry NoSHK/PE01/2627/0024
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - Expiry Date17-Dec-2026
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - Item Name=null
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - HSN Code38245010
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - Quantity=10.450
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - Vendor Name=null
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - Submit by=By Phone
+17:41:49.638 [main] INFO  com.store.testcases.TC_InquiryPage - Remarks fiedlRemarks field
+14:33:11.610 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:33:26.734 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+14:33:58.059 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:34:08.455 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+14:35:11.395 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:35:17.048 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+14:35:24.458 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SPL/REQ01/26-27/0002
+14:35:24.458 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+14:35:25.223 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+14:35:25.224 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+14:36:06.779 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:36:13.546 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+13:25:06.858 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+13:26:28.313 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+13:30:13.292 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+14:35:03.791 [main] INFO  com.store.testcases.TC_DepartmentMaster - **************Demo RMC opened succssesfully**************
+14:35:40.732 [main] INFO  com.store.testcases.TC_DepartmentMaster - **************Demo RMC opened succssesfully**************
+14:36:29.337 [main] INFO  com.store.testcases.TC_DepartmentMaster - **************Demo RMC opened succssesfully**************
+13:21:06.037 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+13:21:11.908 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+13:21:13.005 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+13:21:13.169 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************
+13:22:56.510 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+13:23:01.261 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+13:23:02.344 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+13:23:02.490 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************
+13:24:04.793 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+13:24:08.881 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+13:24:09.900 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+13:24:10.054 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************
+12:36:19.313 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+12:37:26.069 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+12:37:56.892 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+12:38:57.446 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+12:39:07.440 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry NoSHK/PE01/2627/0023
+12:39:07.442 [main] INFO  com.store.testcases.TC_InquiryPage - Expiry Date17-Dec-2026
+12:39:07.442 [main] INFO  com.store.testcases.TC_InquiryPage - Item Name=null
+12:39:07.443 [main] INFO  com.store.testcases.TC_InquiryPage - HSN Code84134000

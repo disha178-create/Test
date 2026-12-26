@@ -1,0 +1,56 @@
+16:07:27.227 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Date: 10-Dec-2026
+16:07:27.234 [main] INFO  com.store.testcases.TC_ProformaInvoice - Item: null
+16:07:27.234 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quantity: 20.000
+16:07:27.234 [main] INFO  com.store.testcases.TC_ProformaInvoice - List Rate: 150.00
+16:07:27.234 [main] INFO  com.store.testcases.TC_ProformaInvoice - Business Term: null
+16:07:27.235 [main] INFO  com.store.testcases.TC_ProformaInvoice - Remarks: Remarks field
+16:09:02.884 [main] INFO  com.store.testcases.TC_ProformaInvoice - **************Demo RMC opened succssesfully**************
+16:09:24.118 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Invoice Save button clicked
+16:09:24.337 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Number: 
+16:09:24.337 [main] INFO  com.store.testcases.TC_ProformaInvoice - Date: 1-Dec-2026
+16:09:24.338 [main] INFO  com.store.testcases.TC_ProformaInvoice - Tax Type: 1
+16:09:24.338 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quotation: null
+16:09:24.338 [main] INFO  com.store.testcases.TC_ProformaInvoice - Party: null
+16:09:24.338 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Number: 45678
+16:09:24.338 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Date: 10-Dec-2026
+16:09:24.338 [main] INFO  com.store.testcases.TC_ProformaInvoice - Item: null
+16:09:24.339 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quantity: 20
+16:09:24.339 [main] INFO  com.store.testcases.TC_ProformaInvoice - List Rate: 150
+16:09:24.339 [main] INFO  com.store.testcases.TC_ProformaInvoice - Business Term: null
+16:09:24.339 [main] INFO  com.store.testcases.TC_ProformaInvoice - Remarks: Remarks field
+16:10:17.707 [main] INFO  com.store.testcases.TC_ProformaInvoice - **************Demo RMC opened succssesfully**************
+16:10:40.565 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Invoice Save button clicked
+16:10:41.884 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Number: PI/0037/2627
+16:10:41.885 [main] INFO  com.store.testcases.TC_ProformaInvoice - Date: 01-Dec-2026
+16:10:41.885 [main] INFO  com.store.testcases.TC_ProformaInvoice - Tax Type: 1
+16:10:41.885 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quotation: null
+16:10:41.885 [main] INFO  com.store.testcases.TC_ProformaInvoice - Party: null
+16:10:41.885 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Number: 45678
+16:10:41.885 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Date: 10-Dec-2026
+16:10:41.886 [main] INFO  com.store.testcases.TC_ProformaInvoice - Item: null
+16:10:41.886 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quantity: 20.000
+16:10:41.886 [main] INFO  com.store.testcases.TC_ProformaInvoice - List Rate: 150.00
+16:10:41.886 [main] INFO  com.store.testcases.TC_ProformaInvoice - Business Term: null
+16:10:41.886 [main] INFO  com.store.testcases.TC_ProformaInvoice - Remarks: Remarks field
+16:55:45.999 [main] INFO  com.store.testcases.TC_ProformaInvoice - **************Demo RMC opened succssesfully**************
+16:56:19.819 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Invoice Save button clicked
+16:56:20.629 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Number: PI/0033/2627
+16:56:20.629 [main] INFO  com.store.testcases.TC_ProformaInvoice - Date: 01-Dec-2026
+16:56:20.629 [main] INFO  com.store.testcases.TC_ProformaInvoice - Tax Type: 1
+16:56:20.629 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quotation: null
+16:56:20.637 [main] INFO  com.store.testcases.TC_ProformaInvoice - Party: null
+16:56:20.637 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Number: 45678
+16:56:20.637 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Date: 10-Dec-2026
+16:56:20.638 [main] INFO  com.store.testcases.TC_ProformaInvoice - Item: null
+16:56:20.638 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quantity: 20.000
+16:56:20.638 [main] INFO  com.store.testcases.TC_ProformaInvoice - List Rate: 150.00
+16:56:20.638 [main] INFO  com.store.testcases.TC_ProformaInvoice - Business Term: null
+16:56:20.638 [main] INFO  com.store.testcases.TC_ProformaInvoice - Remarks: Remarks field
+16:57:59.762 [main] INFO  com.store.testcases.TC_ProformaInvoice - **************Demo RMC opened succssesfully**************
+16:58:23.980 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Invoice Save button clicked
+16:58:24.839 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Number: PI/0033/2627
+16:58:24.839 [main] INFO  com.store.testcases.TC_ProformaInvoice - Date: 01-Dec-2026
+16:58:24.839 [main] INFO  com.store.testcases.TC_ProformaInvoice - Tax Type: 1
+16:58:24.839 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quotation: null
+16:58:24.839 [main] INFO  com.store.testcases.TC_ProformaInvoice - Party: null
+16:58:24.839 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Number: 45678

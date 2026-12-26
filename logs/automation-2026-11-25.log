@@ -1,0 +1,44 @@
+16:30:51.494 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+16:30:55.548 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+16:30:57.640 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+16:30:57.641 [main] INFO  com.store.testcases.TC_RequisitionPage - All record saves successfully
+16:33:57.500 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+16:37:56.857 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+16:43:28.383 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+16:44:09.805 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+16:44:18.340 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+16:44:19.895 [main] INFO  com.store.testcases.TC_RequisitionPage - New button click successfully
+16:44:20.031 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+16:44:24.461 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+17:41:15.525 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+17:41:26.670 [main] INFO  com.store.testcases.TC_IndentPage - New button click successfully
+17:41:26.796 [main] INFO  com.store.testcases.TC_IndentPage - Frame switch successfully
+17:41:29.662 [main] ERROR com.store.testcases.TC_IndentPage - Negative qty accepted30
+17:52:23.074 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:03:31.404 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:03:51.720 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:04:29.079 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:09:08.272 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:11:56.525 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:16:57.149 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:22:21.816 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:23:06.494 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:24:38.784 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:26:19.344 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:29:05.071 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:34:04.495 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:37:18.406 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:39:16.488 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:42:43.329 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:46:45.974 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:50:13.456 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:57:29.099 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+18:58:15.038 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:00:27.484 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:01:17.469 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:06:56.243 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:07:27.092 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:11:37.188 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:12:49.336 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:13:46.947 [main] INFO  com.store.testcases.TC_IndentPage - **************Demo RMC opened succssesfully**************
+19:14:37.908 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************

@@ -1,0 +1,45 @@
+18:01:05.545 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+18:01:10.599 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+18:01:11.869 [main] INFO  com.store.testcases.TC_RequisitionPage - New button click successfully
+18:01:11.998 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+18:01:15.633 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+18:01:15.916 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+18:04:25.165 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+18:04:30.257 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+18:04:30.958 [main] INFO  com.store.testcases.TC_RequisitionPage - New button click successfully
+18:04:31.082 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+18:04:34.001 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+18:04:34.252 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+18:04:49.890 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+18:04:55.663 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+18:04:56.541 [main] INFO  com.store.testcases.TC_RequisitionPage - New button click successfully
+18:04:56.665 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+18:04:59.636 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+18:04:59.884 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+11:50:43.859 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+11:51:06.748 [main] INFO  com.store.testcases.TC_RequisitionPage - ****Requisition page open successfully*****
+11:51:09.503 [main] INFO  com.store.testcases.TC_RequisitionPage - New button click successfully
+11:51:09.629 [main] INFO  com.store.testcases.TC_RequisitionPage - Frame switch successfully
+11:51:13.312 [main] ERROR com.store.testcases.TC_RequisitionPage - Negative qty accepted30
+11:51:13.574 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition number is generated unique
+11:53:49.971 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+11:53:57.092 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+11:53:58.347 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+11:53:58.508 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************
+11:54:11.132 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Record saved successfully**************
+14:33:18.109 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+14:33:37.693 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+14:33:39.605 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+14:33:39.765 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************
+14:33:51.639 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Record saved successfully**************
+14:35:21.662 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+14:35:32.175 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+14:35:34.646 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+14:35:34.799 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************
+14:35:46.095 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Record saved successfully**************
+14:38:47.776 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************
+14:38:58.489 [main] INFO  com.store.testcases.TC_EmployeeMaster - **********Employee Master page***************
+14:38:59.739 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************New Button is visible**************
+14:38:59.898 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Frame Opened sucssesfully**************
+14:39:13.592 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Record saved successfully**************
+15:29:09.340 [main] INFO  com.store.testcases.TC_EmployeeMaster - **************Demo RMC opened succssesfully**************

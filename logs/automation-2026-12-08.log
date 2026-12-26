@@ -1,0 +1,50 @@
+16:34:00.682 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+16:36:01.403 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+16:36:44.675 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+16:51:06.796 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+16:59:53.550 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+17:19:57.745 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+17:21:57.309 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+17:29:06.740 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+17:41:23.185 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+17:42:18.940 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+17:42:25.355 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+17:42:34.272 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SHK/RE01/2627/0032
+17:42:34.272 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+17:42:35.281 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+17:42:35.282 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+17:44:00.127 [main] INFO  com.store.testcases.TC_ProformaInvoice - **************Demo RMC opened succssesfully**************
+17:44:17.723 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Invoice Save button clicked
+17:44:18.931 [main] INFO  com.store.testcases.TC_ProformaInvoice - Proforma Number: PI/0033/2627
+17:44:18.931 [main] INFO  com.store.testcases.TC_ProformaInvoice - Date: 01-Dec-2026
+17:44:18.931 [main] INFO  com.store.testcases.TC_ProformaInvoice - Tax Type: 1
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quotation: null
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - Party: null
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Number: 45678
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - PO Date: 10-Dec-2026
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - Item: null
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - Quantity: 20.000
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - List Rate: 150.00
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - Business Term: null
+17:44:18.932 [main] INFO  com.store.testcases.TC_ProformaInvoice - Remarks: Remarks field
+17:59:48.789 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+18:00:40.456 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+18:04:14.948 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+18:05:15.216 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+18:05:24.471 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry page saved Successfully...
+18:07:16.621 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+18:07:26.822 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry page saved Successfully...
+18:07:27.585 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry NoSHK/PE01/2627/0023
+18:07:27.585 [main] INFO  com.store.testcases.TC_InquiryPage - Expiry Date17-Dec-2026
+18:07:27.586 [main] INFO  com.store.testcases.TC_InquiryPage - Item Name=null
+18:07:27.586 [main] INFO  com.store.testcases.TC_InquiryPage - Quantity=10.450
+18:07:27.586 [main] INFO  com.store.testcases.TC_InquiryPage - Vendor Name=null
+18:07:27.586 [main] INFO  com.store.testcases.TC_InquiryPage - Submit by=By Phone
+18:07:27.587 [main] INFO  com.store.testcases.TC_InquiryPage - Remarks fiedlRemarks field
+18:11:41.773 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+18:11:51.866 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry page saved Successfully...
+18:11:52.672 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry NoSHK/PE01/2627/0022
+18:11:52.672 [main] INFO  com.store.testcases.TC_InquiryPage - Expiry Date17-Dec-2026
+18:11:52.672 [main] INFO  com.store.testcases.TC_InquiryPage - Item Name=null
+18:11:52.672 [main] INFO  com.store.testcases.TC_InquiryPage - Quantity=10.450
+18:11:52.673 [main] INFO  com.store.testcases.TC_InquiryPage - Vendor Name=null

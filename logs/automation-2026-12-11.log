@@ -1,0 +1,55 @@
+15:44:07.359 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+15:44:07.382 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+15:44:07.393 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+15:44:07.412 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+15:44:07.434 [main] INFO  com.store.testcases.TC_PurchaseOrder - PO/34/6788Reference Number
+15:44:07.453 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date
+15:44:07.472 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullItem Name
+15:44:07.483 [main] INFO  com.store.testcases.TC_PurchaseOrder - 350.00List Rate
+15:44:07.501 [main] INFO  com.store.testcases.TC_PurchaseOrder - 50.678Quantity
+15:44:07.533 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullBussiness Term
+15:45:16.442 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+15:45:42.710 [main] INFO  com.store.testcases.TC_PurchaseOrder - SHK/PO/2627/0354Purchase Number
+15:45:42.733 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+15:45:42.753 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+15:45:42.779 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+15:45:42.797 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+15:45:42.813 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date
+15:45:42.831 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullItem Name
+15:45:42.844 [main] INFO  com.store.testcases.TC_PurchaseOrder - 350.00List Rate
+15:45:42.862 [main] INFO  com.store.testcases.TC_PurchaseOrder - 50.678Quantity
+15:45:42.882 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullBussiness Term
+16:08:54.464 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+16:09:57.734 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+16:10:20.911 [main] INFO  com.store.testcases.TC_PurchaseOrder - SHK/PO/2627/0350Purchase Number
+16:10:20.928 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+16:10:20.946 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+16:10:20.957 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+16:10:20.976 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+16:10:21.002 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date
+16:10:21.017 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullItem Name
+16:10:21.036 [main] INFO  com.store.testcases.TC_PurchaseOrder - 350.00List Rate
+16:10:21.057 [main] INFO  com.store.testcases.TC_PurchaseOrder - 50.678Quantity
+16:10:21.076 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullBussiness Term
+16:37:00.768 [main] INFO  com.store.testcases.TC_RequisitionPage - **************Demo RMC opened succssesfully**************
+16:37:12.088 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Started *****
+16:37:17.998 [main] INFO  com.store.testcases.TC_RequisitionPage - Generated Requisition Number: SHK/RE01/2627/0031
+16:37:17.998 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition Quantity: 30
+16:37:18.522 [main] INFO  com.store.testcases.TC_RequisitionPage - Requisition saved and authorized successfully
+16:37:18.522 [main] INFO  com.store.testcases.TC_RequisitionPage - ***** Requisition Test Completed *****
+16:57:48.651 [main] INFO  com.store.testcases.TC_PurchaseOrder - **************Demo RMC opened succssesfully**************
+16:58:11.232 [main] INFO  com.store.testcases.TC_PurchaseOrder - SHK/PO/2627/0351Purchase Number
+16:58:11.251 [main] INFO  com.store.testcases.TC_PurchaseOrder - 15-Dec-2026Valid Date
+16:58:11.263 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullTax Type
+16:58:11.288 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Dec-2026Estimate Date
+16:58:11.302 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullVendor Name
+16:58:11.331 [main] INFO  com.store.testcases.TC_PurchaseOrder - 01-Jan-2027Reference Date
+16:58:11.342 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullItem Name
+16:58:11.362 [main] INFO  com.store.testcases.TC_PurchaseOrder - 350.00List Rate
+16:58:11.382 [main] INFO  com.store.testcases.TC_PurchaseOrder - 50.678Quantity
+16:58:11.402 [main] INFO  com.store.testcases.TC_PurchaseOrder - nullBussiness Term
+18:54:40.305 [main] INFO  com.store.testcases.TC_InquiryPage - **************Demo RMC opened succssesfully**************
+18:54:52.903 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry page saved Successfully...
+18:54:53.748 [main] INFO  com.store.testcases.TC_InquiryPage - Inquiry NoSHK/PE01/2627/0022
+18:54:53.748 [main] INFO  com.store.testcases.TC_InquiryPage - Expiry Date17-Dec-2026
+18:54:53.748 [main] INFO  com.store.testcases.TC_InquiryPage - Item Name=null
